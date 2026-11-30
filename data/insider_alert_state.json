@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 2,
+    "alerts_sent": 1,
     "baselined": 0,
-    "detail_failures": 41,
+    "detail_failures": 28,
     "lookback_days": 10,
-    "new_filings": 44,
+    "new_filings": 29,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 297
@@ -13021,6 +13021,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 6220.2465
+        },
+        {
+          "conviction": 62,
+          "date": "2026-11-25",
+          "owner": "Young Michael T.",
+          "role": "Director",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 27433.199999999997
         }
       ],
       "last_checked": "2026-08-15T22:36:25.709082+00:00",
@@ -13033,7 +13042,8 @@
         "0001368618-26-000017",
         "0001920634-26-000024",
         "0001998996-26-000024",
-        "0002014215-26-000024"
+        "0002014215-26-000024",
+        "0002057526-26-000004"
       ]
     },
     "PEP": {
@@ -17498,5 +17508,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T03:58:43.709923+00:00"
+  "updated_at": "2026-11-30T11:47:35.491058+00:00"
 }
