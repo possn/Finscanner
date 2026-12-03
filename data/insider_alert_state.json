@@ -1,11 +1,11 @@
 {
   "last_change": {
-    "alerts_sent": 16,
+    "alerts_sent": 10,
     "baselined": 0,
-    "detail_failures": 45,
+    "detail_failures": 44,
     "lookback_days": 10,
-    "new_filings": 107,
-    "price_alerts_sent": 41,
+    "new_filings": 57,
+    "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
   },
@@ -1580,6 +1580,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1833744.0
+        },
+        {
+          "conviction": 64,
+          "date": "2026-12-01",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1747663.25
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -1646,7 +1655,8 @@
         "0001104659-26-132480",
         "0001104659-26-132806",
         "0001104659-26-133106",
-        "0001104659-26-133617"
+        "0001104659-26-133617",
+        "0001104659-26-134141"
       ]
     },
     "AGNC": {
@@ -3686,6 +3696,24 @@
           "signal": "sell_reversal",
           "type": "sell",
           "value": 120.72
+        },
+        {
+          "conviction": 40,
+          "date": "2026-12-01",
+          "owner": "BANK OF AMERICA CORP /DE/",
+          "role": "10% owner",
+          "signal": "buy_reversal",
+          "type": "buy",
+          "value": 39712.15
+        },
+        {
+          "conviction": 40,
+          "date": "2026-12-01",
+          "owner": "BANK OF AMERICA CORP /DE/",
+          "role": "10% owner",
+          "signal": "sell_reversal",
+          "type": "sell",
+          "value": 40003.6785
         }
       ],
       "last_checked": "2026-08-15T22:35:59.858874+00:00",
@@ -3727,7 +3755,8 @@
         "0000070858-26-000603",
         "0000070858-26-000604",
         "0000070858-26-000609",
-        "0000070858-26-000611"
+        "0000070858-26-000611",
+        "0000070858-26-000612"
       ]
     },
     "BAM": {
@@ -3935,6 +3964,15 @@
           "signal": "buy",
           "type": "buy",
           "value": 98879.7824
+        },
+        {
+          "conviction": 79,
+          "date": "2026-12-02",
+          "owner": "Sechan II Robert J",
+          "role": "Director",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 99886.995
         }
       ],
       "last_checked": "2026-08-15T22:36:01.594439+00:00",
@@ -3946,7 +3984,8 @@
         "0001493152-26-048314",
         "0001493152-26-048315",
         "0001493152-26-048607",
-        "0001493152-26-054862"
+        "0001493152-26-054862",
+        "0001493152-26-055168"
       ]
     },
     "BMY": {
@@ -11197,6 +11236,24 @@
           "signal": "sell",
           "type": "sell",
           "value": 519564.04000000004
+        },
+        {
+          "conviction": 73,
+          "date": "2026-12-01",
+          "owner": "Boynton John Wilson IV",
+          "role": "Director",
+          "signal": "sell",
+          "type": "sell",
+          "value": 830600.0
+        },
+        {
+          "conviction": 54,
+          "date": "2026-12-01",
+          "owner": "Alonso Sanchez Maria del Dado",
+          "role": "CFO",
+          "signal": "sell",
+          "type": "sell",
+          "value": 41858.44
         }
       ],
       "last_checked": "2026-08-15T22:36:21.191312+00:00",
@@ -11232,7 +11289,9 @@
         "0001513845-26-000147",
         "0001513845-26-000149",
         "0001513845-26-000151",
-        "0001513845-26-000156"
+        "0001513845-26-000156",
+        "0001513845-26-000158",
+        "0001513845-26-000160"
       ]
     },
     "NEE": {
@@ -16139,6 +16198,60 @@
           "signal": "sell",
           "type": "sell",
           "value": 218610.0
+        },
+        {
+          "conviction": 54,
+          "date": "2026-12-02",
+          "owner": "Mitomo Toshimoto",
+          "role": "Chief Strategy Officer (CSO)",
+          "signal": "sell",
+          "type": "sell",
+          "value": 233112.0
+        },
+        {
+          "conviction": 60,
+          "date": "2026-12-02",
+          "owner": "Sashida Shinji",
+          "role": "See Remarks",
+          "signal": "sell",
+          "type": "sell",
+          "value": 673110.8999999999
+        },
+        {
+          "conviction": 54,
+          "date": "2026-12-02",
+          "owner": "Kodera Tsuyoshi",
+          "role": "Chief Digital Officer (CDO)",
+          "signal": "sell",
+          "type": "sell",
+          "value": 177483.0
+        },
+        {
+          "conviction": 54,
+          "date": "2026-12-02",
+          "owner": "Ito Yasuhiro",
+          "role": "Chief People Officer (CPO)",
+          "signal": "sell",
+          "type": "sell",
+          "value": 121854.0
+        },
+        {
+          "conviction": 73,
+          "date": "2026-12-02",
+          "owner": "Totoki Hiroki",
+          "role": "Director, President and CEO",
+          "signal": "sell",
+          "type": "sell",
+          "value": 585429.0
+        },
+        {
+          "conviction": 67,
+          "date": "2026-12-02",
+          "owner": "Platt Jonathan J.",
+          "role": "See Remarks",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 4198494.3
         }
       ],
       "last_checked": "2026-08-15T22:36:32.498469+00:00",
@@ -16150,7 +16263,15 @@
         "0001193125-26-356579",
         "0001193125-26-356583",
         "0001193125-26-391724",
-        "0001193125-26-395188"
+        "0001193125-26-395188",
+        "0001193125-26-486335",
+        "0001193125-26-486346",
+        "0001193125-26-486358",
+        "0001193125-26-486374",
+        "0001193125-26-486380",
+        "0001193125-26-486387",
+        "0001193125-26-486401",
+        "0001193125-26-486406"
       ]
     },
     "SOUN": {
@@ -18335,5 +18456,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T09:10:34.303848+00:00"
+  "updated_at": "2026-12-03T19:36:33.480912+00:00"
 }
