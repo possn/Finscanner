@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 0,
+    "alerts_sent": 1,
     "baselined": 0,
     "detail_failures": 58,
     "lookback_days": 10,
-    "new_filings": 59,
+    "new_filings": 60,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
@@ -1619,6 +1619,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1902562.3
+        },
+        {
+          "conviction": 64,
+          "date": "2026-12-03",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1290899.71
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -1687,7 +1696,8 @@
         "0001104659-26-133106",
         "0001104659-26-133617",
         "0001104659-26-134141",
-        "0001104659-26-134601"
+        "0001104659-26-134601",
+        "0001104659-26-135070"
       ]
     },
     "AGNC": {
@@ -3238,6 +3248,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 42207.492
+        },
+        {
+          "conviction": 31,
+          "date": "2026-12-03",
+          "owner": "Wilder Ben Simon",
+          "role": "Chief Operating Officer",
+          "signal": "sell",
+          "type": "sell",
+          "value": 30000.0
         }
       ],
       "last_checked": "2026-08-15T22:35:58.546395+00:00",
@@ -3277,7 +3296,8 @@
         "0001859690-26-000193",
         "0001859690-26-000194",
         "0001859690-26-000195",
-        "0001859690-26-000196"
+        "0001859690-26-000196",
+        "0001859690-26-000200"
       ]
     },
     "ARRY": {
@@ -19097,5 +19117,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T13:44:16.019428+00:00"
+  "updated_at": "2026-12-07T20:51:54.268839+00:00"
 }
