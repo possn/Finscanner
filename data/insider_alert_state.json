@@ -2,9 +2,9 @@
   "last_change": {
     "alerts_sent": 0,
     "baselined": 0,
-    "detail_failures": 61,
+    "detail_failures": 58,
     "lookback_days": 10,
-    "new_filings": 62,
+    "new_filings": 59,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
@@ -18383,6 +18383,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 937.5
+        },
+        {
+          "conviction": 38,
+          "date": "2026-12-03",
+          "owner": "Chairman David",
+          "role": "SVP, R&D",
+          "signal": "sell",
+          "type": "sell",
+          "value": 14139.9
         }
       ],
       "last_checked": "2026-08-15T22:36:37.493875+00:00",
@@ -18393,7 +18402,8 @@
         "0001976408-26-000898",
         "0001976408-26-000900",
         "0001976408-26-000939",
-        "0001976408-26-000940"
+        "0001976408-26-000940",
+        "0001976408-26-001022"
       ]
     },
     "VZ": {
@@ -19087,5 +19097,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T12:10:37.637086+00:00"
+  "updated_at": "2026-12-07T13:44:16.019428+00:00"
 }
