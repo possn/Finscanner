@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 0,
+    "alerts_sent": 2,
     "baselined": 0,
     "detail_failures": 71,
     "lookback_days": 10,
-    "new_filings": 75,
+    "new_filings": 73,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
@@ -1628,6 +1628,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1290899.71
+        },
+        {
+          "conviction": 64,
+          "date": "2026-12-04",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1286242.6
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -1697,7 +1706,8 @@
         "0001104659-26-133617",
         "0001104659-26-134141",
         "0001104659-26-134601",
-        "0001104659-26-135070"
+        "0001104659-26-135070",
+        "0001104659-26-135477"
       ]
     },
     "AGNC": {
@@ -3914,6 +3924,24 @@
           "signal": "sell_reversal",
           "type": "sell",
           "value": 40003.6785
+        },
+        {
+          "conviction": 16,
+          "date": "2026-07-12",
+          "owner": "BANK OF AMERICA CORP /DE/",
+          "role": "10% owner",
+          "signal": "buy",
+          "type": "buy",
+          "value": 22172.899999999998
+        },
+        {
+          "conviction": 25,
+          "date": "2026-07-12",
+          "owner": "BANK OF AMERICA CORP /DE/",
+          "role": "10% owner",
+          "signal": "sell_reversal",
+          "type": "sell",
+          "value": 21995.0
         }
       ],
       "last_checked": "2026-08-15T22:35:59.858874+00:00",
@@ -3956,7 +3984,8 @@
         "0000070858-26-000604",
         "0000070858-26-000609",
         "0000070858-26-000611",
-        "0000070858-26-000612"
+        "0000070858-26-000612",
+        "0000070858-26-000624"
       ]
     },
     "BAM": {
@@ -19341,5 +19370,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T15:38:39.913655+00:00"
+  "updated_at": "2026-12-08T19:37:25.206687+00:00"
 }
