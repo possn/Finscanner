@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 3,
+    "alerts_sent": 7,
     "baselined": 0,
-    "detail_failures": 89,
+    "detail_failures": 86,
     "lookback_days": 10,
-    "new_filings": 96,
+    "new_filings": 95,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
@@ -4386,6 +4386,15 @@
           "signal": "buy",
           "type": "buy",
           "value": 31638.920000000002
+        },
+        {
+          "conviction": 44,
+          "date": "2026-12-08",
+          "owner": "OAKTREE CAPITAL MANAGEMENT LP",
+          "role": "10% owner",
+          "signal": "sell",
+          "type": "sell",
+          "value": 355330.8
         }
       ],
       "last_checked": "2026-08-15T22:36:01.797318+00:00",
@@ -4398,7 +4407,8 @@
         "0001193125-26-473371",
         "0000950142-26-003149",
         "0001104659-26-135569",
-        "0001104659-26-135943"
+        "0001104659-26-135943",
+        "0001193125-26-493639"
       ]
     },
     "BNS": {
@@ -8415,6 +8425,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 657151.32
+        },
+        {
+          "conviction": 80,
+          "date": "2026-12-09",
+          "owner": "CULP H LAWRENCE JR",
+          "role": "Director, Chairman and CEO",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 3519305.9999999995
         }
       ],
       "last_checked": "2026-08-15T22:36:10.526805+00:00",
@@ -8424,7 +8443,8 @@
         "0001205247-26-000010",
         "0002015929-26-000009",
         "0002015707-26-000005",
-        "0002015720-26-000005"
+        "0002015720-26-000005",
+        "0001205247-26-000012"
       ]
     },
     "GFS": {
@@ -9614,7 +9634,11 @@
         "0002060058-26-000004",
         "0001648401-26-000015",
         "0001655286-26-000004",
-        "0001584883-26-000010"
+        "0001584883-26-000010",
+        "0001700118-26-000011",
+        "0001788574-26-000006",
+        "0001812556-26-000010",
+        "0002060058-26-000006"
       ]
     },
     "HPQ": {
@@ -12536,6 +12560,42 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1866200.7036000001
+        },
+        {
+          "conviction": 74,
+          "date": "2026-12-08",
+          "owner": "Zatlyn Michelle",
+          "role": "Director, President and Board Co-Chair",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 12199155.3273
+        },
+        {
+          "conviction": 77,
+          "date": "2026-12-09",
+          "owner": "Zatlyn Michelle",
+          "role": "Director, President and Board Co-Chair",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 11882508.484900001
+        },
+        {
+          "conviction": 77,
+          "date": "2026-12-10",
+          "owner": "Zatlyn Michelle",
+          "role": "Director, President and Board Co-Chair",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 5820191.1853
+        },
+        {
+          "conviction": 77,
+          "date": "2026-12-10",
+          "owner": "Zatlyn Michelle",
+          "role": "Director, President and Board Co-Chair",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 5726153.302799999
         }
       ],
       "last_checked": "2026-08-15T22:36:21.488693+00:00",
@@ -12574,7 +12634,9 @@
         "0001786951-26-000029",
         "0001786951-26-000031",
         "0001366574-26-000028",
-        "0001366574-26-000030"
+        "0001366574-26-000030",
+        "0001104659-26-136348",
+        "0001104659-26-136349"
       ]
     },
     "NFE": {
@@ -17085,6 +17147,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1284062.0065000001
+        },
+        {
+          "conviction": 44,
+          "date": "2026-12-09",
+          "owner": "TOMASELLO ROBIN",
+          "role": "Chief Accounting Officer",
+          "signal": "sell",
+          "type": "sell",
+          "value": 262848.2106
         }
       ],
       "last_checked": "2026-08-15T22:36:31.280876+00:00",
@@ -17112,7 +17183,8 @@
         "0001866222-26-000045",
         "0001333280-26-000021",
         "0001608511-26-000023",
-        "0001866222-26-000047"
+        "0001866222-26-000047",
+        "0001608511-26-000026"
       ]
     },
     "SANA": {
@@ -19915,5 +19987,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T00:20:25.174534+00:00"
+  "updated_at": "2026-12-11T12:07:16.626830+00:00"
 }
