@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 0,
+    "alerts_sent": 1,
     "baselined": 0,
-    "detail_failures": 92,
+    "detail_failures": 74,
     "lookback_days": 10,
-    "new_filings": 93,
+    "new_filings": 75,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
@@ -9789,6 +9789,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 3127373.3042
+        },
+        {
+          "conviction": 54,
+          "date": "2026-12-09",
+          "owner": "Karros Kirt P",
+          "role": "SVP, Treasurer, Corp Dev",
+          "signal": "sell",
+          "type": "sell",
+          "value": 385966.07999999996
         }
       ],
       "last_checked": "2026-08-15T22:36:13.086363+00:00",
@@ -9822,7 +9831,8 @@
         "0001656326-26-000010",
         "0001648401-26-000019",
         "0001655286-26-000006",
-        "0001648401-26-000017"
+        "0001648401-26-000017",
+        "0001584883-26-000014"
       ]
     },
     "HPQ": {
@@ -20314,5 +20324,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T23:12:19.141051+00:00"
+  "updated_at": "2026-12-13T10:02:21.908997+00:00"
 }
