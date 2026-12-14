@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 0,
+    "alerts_sent": 1,
     "baselined": 0,
-    "detail_failures": 74,
+    "detail_failures": 62,
     "lookback_days": 10,
-    "new_filings": 75,
+    "new_filings": 63,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 296
@@ -1747,6 +1747,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1369799.0
+        },
+        {
+          "conviction": 64,
+          "date": "2026-12-10",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1265831.3199999998
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -1823,7 +1832,8 @@
         "0001104659-26-135816",
         "0000004977-26-000114",
         "0001104659-26-136133",
-        "0001104659-26-136562"
+        "0001104659-26-136562",
+        "0001104659-26-136806"
       ]
     },
     "AGNC": {
@@ -20325,5 +20335,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T22:56:30.742169+00:00"
+  "updated_at": "2026-12-14T17:37:58.278226+00:00"
 }
