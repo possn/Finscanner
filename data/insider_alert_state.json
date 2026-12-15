@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 14,
+    "alerts_sent": 3,
     "baselined": 0,
-    "detail_failures": 67,
+    "detail_failures": 70,
     "lookback_days": 10,
-    "new_filings": 114,
+    "new_filings": 72,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -1757,6 +1757,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1265831.3199999998
+        },
+        {
+          "conviction": 61,
+          "date": "2026-12-11",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1236040.0
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -1834,7 +1843,8 @@
         "0000004977-26-000114",
         "0001104659-26-136133",
         "0001104659-26-136562",
-        "0001104659-26-136806"
+        "0001104659-26-136806",
+        "0001104659-26-137180"
       ]
     },
     "AGNC": {
@@ -9936,6 +9946,24 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1059177.8
+        },
+        {
+          "conviction": 60,
+          "date": "2026-12-10",
+          "owner": "Cox Jeremy",
+          "role": "SVP, Controller & CTO",
+          "signal": "sell",
+          "type": "sell",
+          "value": 703065.24
+        },
+        {
+          "conviction": 57,
+          "date": "2026-12-11",
+          "owner": "Cox Jeremy",
+          "role": "SVP, Controller & CTO",
+          "signal": "sell",
+          "type": "sell",
+          "value": 577760.2000000001
         }
       ],
       "last_checked": "2026-08-15T22:36:13.086363+00:00",
@@ -9975,7 +10003,8 @@
         "0001656326-26-000012",
         "0001700118-26-000015",
         "0001812556-26-000014",
-        "0002060058-26-000010"
+        "0002060058-26-000010",
+        "0001655286-26-000010"
       ]
     },
     "HPQ": {
@@ -20537,5 +20566,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T03:47:42.254704+00:00"
+  "updated_at": "2026-12-15T14:04:59.987420+00:00"
 }
