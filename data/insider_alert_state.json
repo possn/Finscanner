@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 4,
+    "alerts_sent": 2,
     "baselined": 0,
     "detail_failures": 93,
     "lookback_days": 10,
-    "new_filings": 112,
+    "new_filings": 95,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -20148,6 +20148,24 @@
           "signal": "sell",
           "type": "sell",
           "value": 10340.575
+        },
+        {
+          "conviction": 70,
+          "date": "2026-12-16",
+          "owner": "BLITZER MICHAEL",
+          "role": "Director",
+          "signal": "strong_buy",
+          "type": "buy",
+          "value": 2796000.0
+        },
+        {
+          "conviction": 62,
+          "date": "2026-12-16",
+          "owner": "Steele William Robert Jr",
+          "role": "Chief Financial Officer",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 22000.0
         }
       ],
       "last_checked": "2026-08-15T22:36:36.286430+00:00",
@@ -20160,7 +20178,9 @@
         "0001897745-26-000017",
         "0002060188-26-000009",
         "0001458423-26-000012",
-        "0002163509-26-000005"
+        "0002163509-26-000005",
+        "0001458423-26-000014",
+        "0002060188-26-000011"
       ]
     },
     "USB": {
@@ -21183,5 +21203,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-17T07:23:28.044402+00:00"
+  "updated_at": "2026-12-17T14:28:23.687257+00:00"
 }
