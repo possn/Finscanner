@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 1,
+    "alerts_sent": 7,
     "baselined": 0,
     "detail_failures": 94,
     "lookback_days": 10,
-    "new_filings": 99,
+    "new_filings": 105,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -4932,6 +4932,60 @@
           "signal": "sell_reversal",
           "type": "sell",
           "value": 1680308.9849999999
+        },
+        {
+          "conviction": 56,
+          "date": "2026-12-16",
+          "owner": "Mawjee Jehan",
+          "role": "Chief Accounting Officer",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 83000.0
+        },
+        {
+          "conviction": 56,
+          "date": "2026-12-17",
+          "owner": "Mawjee Jehan",
+          "role": "Chief Accounting Officer",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 83000.0
+        },
+        {
+          "conviction": 63,
+          "date": "2026-12-16",
+          "owner": "Mawjee Jehan",
+          "role": "Chief Accounting Officer",
+          "signal": "sell_reversal",
+          "type": "sell",
+          "value": 227500.0
+        },
+        {
+          "conviction": 60,
+          "date": "2026-12-17",
+          "owner": "Mawjee Jehan",
+          "role": "Chief Accounting Officer",
+          "signal": "sell_reversal",
+          "type": "sell",
+          "value": 240000.0
+        },
+        {
+          "conviction": 71,
+          "date": "2026-12-17",
+          "owner": "Snowling Harvey Edward",
+          "role": "Chief Operating Officer",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 249000.0
+        },
+        {
+          "conviction": 66,
+          "date": "2026-12-17",
+          "owner": "Snowling Harvey Edward",
+          "role": "Chief Operating Officer",
+          "signal": "sell_reversal",
+          "type": "sell",
+          "value": 714435.0
         }
       ],
       "last_checked": "2026-08-15T22:36:02.150700+00:00",
@@ -4962,7 +5016,9 @@
         "0001628280-26-075382",
         "0001628280-26-075874",
         "0001628280-26-076150",
-        "0001628280-26-078546"
+        "0001628280-26-078546",
+        "0001628280-26-080296",
+        "0001628280-26-080305"
       ]
     },
     "BSX": {
@@ -14046,7 +14102,13 @@
         "0001225208-26-007815",
         "0001225208-26-008361",
         "0001225208-26-008515",
-        "0001225208-26-008516"
+        "0001225208-26-008516",
+        "0001225208-26-009785",
+        "0001225208-26-009786",
+        "0001225208-26-009787",
+        "0001225208-26-009788",
+        "0001225208-26-009789",
+        "0001225208-26-009790"
       ]
     },
     "NTNX": {
@@ -19031,6 +19093,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1126575.08
+        },
+        {
+          "conviction": 57,
+          "date": "2026-12-16",
+          "owner": "Nishino Hideaki",
+          "role": "See Remarks",
+          "signal": "sell",
+          "type": "sell",
+          "value": 983580.0
         }
       ],
       "last_checked": "2026-08-15T22:36:32.498469+00:00",
@@ -19054,7 +19125,8 @@
         "0001193125-26-486313",
         "0001193125-26-486325",
         "0001193125-26-497214",
-        "0001193125-26-497227"
+        "0001193125-26-497227",
+        "0001193125-26-502232"
       ]
     },
     "SOUN": {
@@ -19486,7 +19558,9 @@
         "0001300111-26-000009",
         "0002097345-26-000023",
         "0002107555-26-000007",
-        "0001832041-26-000005"
+        "0001832041-26-000005",
+        "0001354750-26-000003",
+        "0001720602-26-000003"
       ]
     },
     "STAG": {
@@ -21693,5 +21767,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T14:00:30.984058+00:00"
+  "updated_at": "2026-12-18T18:11:14.112987+00:00"
 }
