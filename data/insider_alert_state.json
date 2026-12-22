@@ -1,6 +1,6 @@
 {
   "last_change": {
-    "alerts_sent": 1,
+    "alerts_sent": 3,
     "baselined": 0,
     "detail_failures": 79,
     "lookback_days": 10,
@@ -1845,6 +1845,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1302875.0
+        },
+        {
+          "conviction": 61,
+          "date": "2026-12-18",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1240398.5
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -1928,7 +1937,8 @@
         "0000004977-26-000116",
         "0001104659-26-138639",
         "0001104659-26-138898",
-        "0001104659-26-139386"
+        "0001104659-26-139386",
+        "0001104659-26-139990"
       ]
     },
     "AGNC": {
@@ -7587,6 +7597,24 @@
           "signal": "sell",
           "type": "sell",
           "value": 898017.9123999999
+        },
+        {
+          "conviction": 51,
+          "date": "2026-12-18",
+          "owner": "West Roderick J",
+          "role": "EVP, Global Supply Chain",
+          "signal": "sell",
+          "type": "sell",
+          "value": 169155.5862
+        },
+        {
+          "conviction": 57,
+          "date": "2026-12-18",
+          "owner": "ELLIOTT ANITA C",
+          "role": "SVP & Chief Accounting Officer",
+          "signal": "sell",
+          "type": "sell",
+          "value": 642638.5128
         }
       ],
       "last_checked": "2026-08-15T22:36:06.250501+00:00",
@@ -7602,7 +7630,9 @@
         "0000029534-26-000094",
         "0000029534-26-000096",
         "0000029534-26-000098",
-        "0000029534-26-000100"
+        "0000029534-26-000100",
+        "0000029534-26-000102",
+        "0000029534-26-000104"
       ]
     },
     "DGXX": {
@@ -22135,5 +22165,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T15:05:50.865149+00:00"
+  "updated_at": "2026-12-22T19:26:49.126027+00:00"
 }
