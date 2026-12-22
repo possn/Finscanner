@@ -4,7 +4,7 @@
     "baselined": 0,
     "detail_failures": 79,
     "lookback_days": 10,
-    "new_filings": 94,
+    "new_filings": 80,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -12211,6 +12211,15 @@
           "signal": "buy",
           "type": "buy",
           "value": 3695.5099999999998
+        },
+        {
+          "conviction": 51,
+          "date": "2026-12-21",
+          "owner": "Elsztain Alejandro Gustavo",
+          "role": "Director",
+          "signal": "buy",
+          "type": "buy",
+          "value": 26149.16
         }
       ],
       "last_checked": "2026-08-15T22:36:17.674515+00:00",
@@ -12224,7 +12233,8 @@
         "0002119764-26-000057",
         "0002119764-26-000059",
         "0002119764-26-000063",
-        "0002119764-26-000065"
+        "0002119764-26-000065",
+        "0002119764-26-000067"
       ]
     },
     "LPTH": {
@@ -22113,5 +22123,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T03:58:32.480790+00:00"
+  "updated_at": "2026-12-22T11:44:31.535319+00:00"
 }
