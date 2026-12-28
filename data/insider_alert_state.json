@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 3,
+    "alerts_sent": 1,
     "baselined": 0,
     "detail_failures": 28,
     "lookback_days": 10,
-    "new_filings": 33,
+    "new_filings": 29,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -16451,12 +16451,22 @@
           "signal": "buy",
           "type": "buy",
           "value": 4215.0
+        },
+        {
+          "conviction": 70,
+          "date": "2026-12-23",
+          "owner": "Filho Jose Joao Abdalla",
+          "role": "Director",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 4090000.0
         }
       ],
       "last_checked": "2026-08-15T22:36:25.450056+00:00",
       "seen_accessions": [
         "0001292814-26-004950",
-        "0001292814-26-005450"
+        "0001292814-26-005450",
+        "0001292814-26-005640"
       ]
     },
     "PDYN": {
@@ -22473,5 +22483,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T17:56:19.799381+00:00"
+  "updated_at": "2026-12-28T20:08:14.637938+00:00"
 }
