@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 6,
+    "alerts_sent": 2,
     "baselined": 0,
     "detail_failures": 25,
     "lookback_days": 10,
-    "new_filings": 40,
+    "new_filings": 29,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -4103,6 +4103,42 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 11995435.600000001
+        },
+        {
+          "conviction": 38,
+          "date": "2026-12-28",
+          "owner": "Yu Siying",
+          "role": "General Counsel",
+          "signal": "sell",
+          "type": "sell",
+          "value": 70767.4
+        },
+        {
+          "conviction": 38,
+          "date": "2026-12-28",
+          "owner": "Jiang Fang",
+          "role": "Chief People Officer",
+          "signal": "sell",
+          "type": "sell",
+          "value": 51090.049999999996
+        },
+        {
+          "conviction": 57,
+          "date": "2026-12-28",
+          "owner": "Xu Hong",
+          "role": "Chief Financial Officer",
+          "signal": "sell",
+          "type": "sell",
+          "value": 136330.69999999998
+        },
+        {
+          "conviction": 57,
+          "date": "2026-12-28",
+          "owner": "Jiang Fan (FJ)",
+          "role": "CEO of Business Group",
+          "signal": "sell",
+          "type": "sell",
+          "value": 141900.55
         }
       ],
       "last_checked": "2026-08-15T22:35:59.696789+00:00",
@@ -4124,7 +4160,11 @@
         "0001193125-26-405912",
         "0001193125-26-411206",
         "0001193125-26-413032",
-        "0001193125-26-413036"
+        "0001193125-26-413036",
+        "0001193125-26-511231",
+        "0001193125-26-511235",
+        "0001193125-26-511238",
+        "0001193125-26-511239"
       ]
     },
     "BAC": {
@@ -22579,5 +22619,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T03:02:26.303047+00:00"
+  "updated_at": "2026-12-29T11:14:48.078180+00:00"
 }
