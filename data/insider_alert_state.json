@@ -2,9 +2,9 @@
   "last_change": {
     "alerts_sent": 2,
     "baselined": 0,
-    "detail_failures": 25,
+    "detail_failures": 28,
     "lookback_days": 10,
-    "new_filings": 27,
+    "new_filings": 31,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -16403,6 +16403,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 685245.0
+        },
+        {
+          "conviction": 74,
+          "date": "2026-12-23",
+          "owner": "Golechha Dipak",
+          "role": "EVP, Chief Financial Officer",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 3721803.52
         }
       ],
       "last_checked": "2026-08-15T22:36:25.149530+00:00",
@@ -16440,7 +16449,9 @@
         "0001493152-26-056427",
         "0001493152-26-056716",
         "0001493152-26-057221",
-        "0001493152-26-057677"
+        "0001493152-26-057677",
+        "0001493152-26-058600",
+        "0001493152-26-058601"
       ]
     },
     "PATH": {
@@ -22602,6 +22613,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 744655.98
+        },
+        {
+          "conviction": 64,
+          "date": "2026-12-28",
+          "owner": "RUBIN KEVIN",
+          "role": "Chief Financial Officer",
+          "signal": "sell",
+          "type": "sell",
+          "value": 152211.957
         }
       ],
       "last_checked": "2026-08-15T22:36:39.173337+00:00",
@@ -22626,7 +22646,8 @@
         "0001198529-26-000002",
         "0001435941-26-000002",
         "0001713683-26-000288",
-        "0001713683-26-000290"
+        "0001713683-26-000290",
+        "0001713683-26-000292"
       ]
     },
     "ZTS": {
@@ -22639,5 +22660,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T15:51:36.783648+00:00"
+  "updated_at": "2026-12-30T00:48:03.309817+00:00"
 }
