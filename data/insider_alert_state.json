@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 1,
+    "alerts_sent": 5,
     "baselined": 0,
-    "detail_failures": 28,
+    "detail_failures": 30,
     "lookback_days": 10,
-    "new_filings": 29,
+    "new_filings": 35,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -6148,6 +6148,24 @@
           "signal": "sell",
           "type": "sell",
           "value": 157906.5
+        },
+        {
+          "conviction": 51,
+          "date": "2026-12-28",
+          "owner": "KM&T Investment Holdings, LLC",
+          "role": "10% owner",
+          "signal": "sell",
+          "type": "sell",
+          "value": 472023.86999999994
+        },
+        {
+          "conviction": 51,
+          "date": "2026-12-29",
+          "owner": "KM&T Investment Holdings, LLC",
+          "role": "10% owner",
+          "signal": "sell",
+          "type": "sell",
+          "value": 439657.06000000006
         }
       ],
       "last_checked": "2026-08-15T22:36:04.194333+00:00",
@@ -6178,7 +6196,8 @@
         "0001227654-26-000107",
         "0002108014-26-000007",
         "0001193125-26-508540",
-        "0001193125-26-510704"
+        "0001193125-26-510704",
+        "0001193125-26-515290"
       ]
     },
     "CMPS": {
@@ -8372,7 +8391,8 @@
         "0001847946-26-000016",
         "0001686963-26-000014",
         "0001754881-26-000016",
-        "0001363092-26-000008"
+        "0001363092-26-000008",
+        "0001847946-26-000018"
       ]
     },
     "ENB": {
@@ -16630,13 +16650,33 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 4090000.0
+        },
+        {
+          "conviction": 70,
+          "date": "2026-12-28",
+          "owner": "Filho Jose Joao Abdalla",
+          "role": "Director",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 4120000.0
+        },
+        {
+          "conviction": 70,
+          "date": "2026-12-29",
+          "owner": "Filho Jose Joao Abdalla",
+          "role": "Director",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 4184999.9999999995
         }
       ],
       "last_checked": "2026-08-15T22:36:25.450056+00:00",
       "seen_accessions": [
         "0001292814-26-004950",
         "0001292814-26-005450",
-        "0001292814-26-005640"
+        "0001292814-26-005640",
+        "0001119639-26-000005",
+        "0001119639-26-000007"
       ]
     },
     "PDYN": {
@@ -19410,6 +19450,15 @@
           "signal": "buy",
           "type": "buy",
           "value": 43596.0
+        },
+        {
+          "conviction": 67,
+          "date": "2026-12-29",
+          "owner": "Kennedy Kelly J.",
+          "role": "Director",
+          "signal": "sell",
+          "type": "sell",
+          "value": 104800.0
         }
       ],
       "last_checked": "2026-08-15T22:36:31.615731+00:00",
@@ -19421,7 +19470,8 @@
         "0001628280-26-080878",
         "0001628280-26-080881",
         "0001628280-26-080883",
-        "0001628280-26-080885"
+        "0001628280-26-080885",
+        "0001545591-26-000012"
       ]
     },
     "SBUX": {
@@ -22689,5 +22739,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T15:17:55.413719+00:00"
+  "updated_at": "2026-12-30T22:14:34.454270+00:00"
 }
