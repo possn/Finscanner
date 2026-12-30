@@ -4,7 +4,7 @@
     "baselined": 0,
     "detail_failures": 28,
     "lookback_days": 10,
-    "new_filings": 38,
+    "new_filings": 29,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -5240,6 +5240,15 @@
           "signal": "cluster_buy",
           "type": "buy",
           "value": 2499250.0
+        },
+        {
+          "conviction": 98,
+          "date": "2026-12-30",
+          "owner": "Troim Tor Olav",
+          "role": "Director",
+          "signal": "cluster_buy",
+          "type": "buy",
+          "value": 18200000.0
         }
       ],
       "last_checked": "2026-08-15T22:36:02.150700+00:00",
@@ -5273,7 +5282,8 @@
         "0001628280-26-078546",
         "0001628280-26-080296",
         "0001628280-26-080305",
-        "0001628280-26-080780"
+        "0001628280-26-080780",
+        "0001628280-26-081463"
       ]
     },
     "BSX": {
@@ -22679,5 +22689,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T08:00:12.367740+00:00"
+  "updated_at": "2026-12-30T15:17:55.413719+00:00"
 }
