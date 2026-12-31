@@ -1,10 +1,10 @@
 {
   "last_change": {
-    "alerts_sent": 5,
+    "alerts_sent": 2,
     "baselined": 0,
     "detail_failures": 30,
     "lookback_days": 10,
-    "new_filings": 35,
+    "new_filings": 32,
     "price_alerts_sent": 0,
     "requested": 479,
     "sec_issuers": 295
@@ -535,6 +535,15 @@
           "signal": "sell",
           "type": "sell",
           "value": 855699.2000000001
+        },
+        {
+          "conviction": 60,
+          "date": "2026-12-29",
+          "owner": "Newstead Jennifer",
+          "role": "SVP, GC and Government Affairs",
+          "signal": "sell",
+          "type": "sell",
+          "value": 853715.2000000001
         }
       ],
       "last_checked": "2026-08-15T22:35:54.232345+00:00",
@@ -567,7 +576,8 @@
         "0001140361-26-047716",
         "0001140361-26-048647",
         "0001140361-26-048649",
-        "0001140361-26-049485"
+        "0001140361-26-049485",
+        "0001140361-26-049908"
       ]
     },
     "ABEV": {
@@ -1947,6 +1957,15 @@
           "signal": "large_sale",
           "type": "sell",
           "value": 1279090.0
+        },
+        {
+          "conviction": 61,
+          "date": "2026-12-28",
+          "owner": "Japan Post Holdings Co., Ltd.",
+          "role": "10% owner",
+          "signal": "large_sale",
+          "type": "sell",
+          "value": 1239988.0
         }
       ],
       "last_checked": "2026-08-15T22:35:55.760878+00:00",
@@ -2035,7 +2054,8 @@
         "0001104659-26-140464",
         "0001104659-26-140817",
         "0001104659-26-141169",
-        "0001104659-26-141170"
+        "0001104659-26-141170",
+        "0001104659-26-141751"
       ]
     },
     "AGNC": {
@@ -22739,5 +22759,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T22:14:34.454270+00:00"
+  "updated_at": "2026-12-31T02:50:39.107435+00:00"
 }
